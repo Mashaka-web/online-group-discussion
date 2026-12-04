@@ -24,7 +24,42 @@ header{background:#075E54;color:white;padding:12px;font-weight:bold}
 @media(max-width:600px){#side{display:none}}
 </style>
 </head>
+<body<style>
+<!-- VIDEO BUTTON -->
+<div style="text-align:center; padding:10px; background:#25D366;">
+  <button onclick="openVideo()" style="padding:10px 20px; background:white; color:black; border:none; border-radius:20px; font-weight:bold; cursor:pointer;">
+    🎥 Join Video Call
+  </button>
+</div>
+<script>
+function openVideo(){
+  let room = prompt("Andika jina la chumba cha video, mfano: Mashaka1", "Mashaka1");
+  if(room){
+    window.open("https://meet.jit.si/MashakaGroup-" + room, "_blank");
+  }
+}
+</script>
+#login{height:100vh;display:flex;align-items:center;justify-content:center}
+.card{background:white;padding:25px;border-radius:12px;width:90%;max-width:350px;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,.2)}
+input{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px}
+button{width:100%;padding:12px;background:#25D366;color:white;border:none;border-radius:8px;font-weight:bold;cursor:pointer}
+#app{display:none;height:100vh;flex-direction:column}
+header{background:#075E54;color:white;padding:12px;font-weight:bold}
+#main{flex:1;display:flex;overflow:hidden}
+#chat{flex:1;display:flex;flex-direction:column;background:#ece5dd}
+#messages{flex:1;overflow-y:auto;padding:10px}
+.msg{background:white;padding:8px 12px;border-radius:8px;margin:5px 0;max-width:80%;width:fit-content}
+.msg b{color:#075E54}
+#side{width:180px;background:white;border-left:1px solid #ddd;padding:10px;overflow-y:auto}
+#sendBox{display:flex;padding:8px;background:white}
+#sendBox input{flex:1;margin:0 8px 0 0}
+#sendBox button{width:70px}
+@media(max-width:600px){#side{display:none}}
+</style>
+</head>
 <body>
+
+  >
 <style>
 *{box-sizing:border-box;font-family:Arial} body{margin:0;background:#ece5dd}
 #login{height:100vh;display:flex;align-items:center;justify-content:center}
